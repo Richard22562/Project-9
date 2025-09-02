@@ -1,0 +1,26 @@
+.Heading{
+    color: green;
+    text-shadow: 2px 2px 5px gray;
+    text-decoration:underline;
+    font-style: italic;
+}
+body{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: aqua;
+    margin: 10px;
+}
+#Green{
+    color: green;
+    font-weight: bold;
+    font-style: italic;
+}
+.Orange{
+    color: green;
+    font-weight: bold;
+    font-style: italic;
+}
+.Blue{
+    color: green;
+    font-weight: bold;
+    font-style: italic;
+}
